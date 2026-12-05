@@ -8,9 +8,9 @@
 	},
 	"id": "baflo.level-preview",
 	"name": "Level Preview",
-	"version": "v1.0.0",
+	"version": "v1.0.1",
 	"developer": "Baflo",
-	"description": "Scroll through a level before playing to sight read it",
+	"description": "Look through a level before you play it, great for sight reading when star grinding.",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	}
